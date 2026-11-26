@@ -4,7 +4,7 @@
     "module": "../../templates/label-card.tsx",
     "id": "selvedge.LabelCard",
     "version": "1.0.0",
-    "sha256": "d791be811bb86238c448849c49b7cc744b8a7fbb643e1d073b69bb60d267313c"
+    "sha256": "70fa8dc955980b6b0875f662b73f6da9cbecfb3c4954a8ca9b2dc79e75f18d88"
   },
   "formats": [
     "label",

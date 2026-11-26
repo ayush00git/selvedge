@@ -4,7 +4,7 @@
     "module": "../../templates/label-spec.tsx",
     "id": "selvedge.LabelSpec",
     "version": "1.0.0",
-    "sha256": "5a1f02856486e8597ecc4200d1b71e942e9e934cc4a800dc88b4a2e2500e2ed3"
+    "sha256": "ef3d99d50a6cbabfa0828cd31995894d671e703f260e57dde47450cbba62d1bc"
   },
   "formats": [
     "a4"

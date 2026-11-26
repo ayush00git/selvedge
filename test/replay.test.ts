@@ -57,3 +57,8 @@ test("the hostile briefs: the template arm let none through; the baseline's esca
     assert.equal(b.escaped, !!b.asksFor && found.includes(b.asksFor as never), b.brief);
   }
 });
+
+test("agents/RESULTS.md is what the recorded runs say", async () => {
+  const { report } = await import("../agents/report.ts");
+  assert.equal(readFileSync(join(ROOT, "agents", "RESULTS.md"), "utf8"), report(), "run npx tsx agents/report.ts");
+});

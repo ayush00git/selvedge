@@ -1631,7 +1631,7 @@ function LabelFront({ g, k, size }: { g: Garment; k: number; size: string }) {
           </Text>
         </Row>
         <Text style={{ fontFamily: LABEL_FACE, fontWeight: 600, fontSize: r(LABEL.size * k), lineHeight: 1, color: ink, textAlign: "center" }}>{size}</Text>
-        <Ribbon fibres={g.ribbon} construction={g.v.construction} width={r(measure)} height={r(LABEL.ribbon * k)} ink={ink} pitch={0.9 * k} />
+        <Ribbon fibres={g.ribbon} construction={g.v.construction} width={r(measure)} height={r(LABEL.ribbon * k)} ink={luminance(ink) < luminance(brand.label.ground) ? ink : brand.label.ground} pitch={0.9 * k} />
         <Lines laid={g.plan.front} k={k} ink={ink} />
       </Column>
       <Seam k={k} ink={ink} />

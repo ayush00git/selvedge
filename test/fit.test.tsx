@@ -64,6 +64,7 @@ test("every line the labels can print fits the label's 26 mm at 6 pt", async () 
     });
   }
   assert.ok(lines.length > 1000, `${lines.length} lines`);
+  console.log(`${lines.length} distinct lines measured`);
   assert.deepEqual(failures, [], `${failures.length} of ${lines.length} lines don't fit:\n${failures.slice(0, 20).join("\n")}`);
 });
 
