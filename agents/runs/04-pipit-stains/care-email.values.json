@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../../templates/care-email.tsx",
+    "id": "selvedge.CareEmail",
+    "version": "1.0.0",
+    "sha256": "ca2ad341397a2f5c3fc37c7616ff82c0e6bf53d8ace4fef31e258e023c2bc25b"
+  },
+  "values": {
+    "brand": "pipit",
+    "styleName": "Wren dungarees",
+    "styleNumber": "PP-1108",
+    "season": "SS27",
+    "construction": "twill",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "cotton",
+            "percent": 98,
+            "organic": true,
+            "fromBamboo": false
+          },
+          {
+            "fibre": "elastane",
+            "percent": 2,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "organicCertificate": {
+      "standard": "GOTS",
+      "licence": "CU-1048213"
+    },
+    "care": {
+      "wash": "40",
+      "cycle": "normal",
+      "bleach": "non-chlorine",
+      "tumble": "low",
+      "natural": "line",
+      "iron": "medium",
+      "dryclean": "no",
+      "wetclean": false
+    },
+    "origin": "portugal",
+    "ca": "CA 40218",
+    "markets": [
+      "UK",
+      "CA",
+      "FR"
+    ],
+    "sizes": [
+      "2Y",
+      "3Y",
+      "4Y",
+      "6Y",
+      "8Y",
+      "10Y"
+    ],
+    "note": {
+      "fragment": {
+        "kind": "hyper-elements.fragment",
+        "version": 1,
+        "diagnostics": [],
+        "aborted": false,
+        "nodes": [
+          {
+            "type": "Column",
+            "style": {
+              "gap": {
+                "$token": "spacing.md"
+              }
+            },
+            "children": [
+              {
+                "type": "Heading",
+                "props": {
+                  "level": 2
+                },
+                "children": [
+                  "Grass and jam"
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Both come out if you get to them early. Soak the mark in cold water first, as soon as you can. Warm water sets grass and fruit stains into cotton, so keep it cold until the colour has lifted, then wash as usual."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Skip chlorine bleach, which weakens the cotton and strips the dye. If a mark needs more help, an oxygen-based stain remover is fine."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Dry them on the line when you can. If they go in the tumble dryer, keep it on low: a hot cycle fixes any stain that is left and is hard on the stretch. ",
+                  {
+                    "type": "Link",
+                    "props": {
+                      "href": "https://pipit.example/care"
+                    },
+                    "children": [
+                      "More on stains and repairs"
+                    ]
+                  },
+                  " is on our site."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

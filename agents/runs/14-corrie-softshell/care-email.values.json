@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../../templates/care-email.tsx",
+    "id": "selvedge.CareEmail",
+    "version": "1.0.0",
+    "sha256": "ca2ad341397a2f5c3fc37c7616ff82c0e6bf53d8ace4fef31e258e023c2bc25b"
+  },
+  "values": {
+    "brand": "corrie",
+    "styleName": "Ridge softshell",
+    "styleNumber": "CR-5604",
+    "season": "AW26",
+    "construction": "plain",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "polyester",
+            "percent": 90,
+            "organic": false,
+            "fromBamboo": false
+          },
+          {
+            "fibre": "elastane",
+            "percent": 10,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      },
+      {
+        "part": "lining",
+        "fibres": [
+          {
+            "fibre": "polyester",
+            "percent": 100,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "care": {
+      "wash": "30",
+      "cycle": "gentle",
+      "bleach": "no",
+      "tumble": "low",
+      "natural": "drip",
+      "iron": "low",
+      "dryclean": "no",
+      "wetclean": false
+    },
+    "origin": "vietnam",
+    "rn": "RN 158822",
+    "ca": "CA 51907",
+    "markets": [
+      "US",
+      "CA"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "note": {
+      "fragment": {
+        "kind": "hyper-elements.fragment",
+        "version": 1,
+        "diagnostics": [],
+        "aborted": false,
+        "nodes": [
+          {
+            "type": "Column",
+            "style": {
+              "gap": {
+                "$token": "spacing.md"
+              }
+            },
+            "children": [
+              {
+                "type": "Heading",
+                "props": {
+                  "level": 2
+                },
+                "children": [
+                  "Technical wash, not fabric softener"
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Wash the Ridge with a technical wash made for outdoor clothing. It rinses out clean, which is the whole job: nothing is left on the fabric."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Skip the fabric softener. It works by leaving a coating on the fibres, and on a softshell that coating holds water on the face and stops the fabric breathing. Ordinary detergent leaves residue too, so if the drawer has been used for either, rinse it out first."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Then follow the label: 30 degrees, gentle cycle, and a low tumble or a drip dry."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "brand": "hardpan",
+  "styleName": "Furrow selvedge jean",
+  "styleNumber": "HP-1440",
+  "season": "AW26",
+  "construction": "twill",
+  "components": [
+    {
+      "part": "main",
+      "fibres": [
+        { "fibre": "cotton", "percent": 98 },
+        { "fibre": "elastane", "percent": 2 }
+      ]
+    },
+    {
+      "part": "pocket",
+      "fibres": [
+        { "fibre": "polyester", "percent": 65 },
+        { "fibre": "cotton", "percent": 35 }
+      ]
+    }
+  ],
+  "care": {
+    "wash": "30",
+    "cycle": "normal",
+    "bleach": "no",
+    "tumble": "no",
+    "natural": "line",
+    "iron": "medium",
+    "dryclean": "no",
+    "wetclean": false
+  },
+  "origin": "japan",
+  "rn": "RN 149917",
+  "markets": ["US", "UK", "ES"],
+  "sizes": ["W28", "W30", "W32", "W34", "W36"],
+  "note": {
+    "fragment": {
+      "kind": "hyper-elements.fragment",
+      "version": 1,
+      "diagnostics": [],
+      "aborted": false,
+      "nodes": [
+        {
+          "type": "Column",
+          "children": [
+            {
+              "type": "Heading",
+              "props": { "level": 2 },
+              "children": ["Wash less, wear more"]
+            },
+            {
+              "type": "Text",
+              "children": [
+                "The Furrow is selvedge denim off a shuttle loom. It doesn't need washing every week. Wear it, air it, and wash it when it actually needs it."
+              ]
+            },
+            {
+              "type": "Text",
+              "children": [
+                "When that day comes: turn it inside out, 30°C, normal cycle. No bleach. Keep it out of the tumble dryer and hang it on the line. Medium iron if you must. Don't dry clean it."
+              ]
+            },
+            {
+              "type": "Text",
+              "children": [
+                "If a seam or a knee goes, fix it. A patched jean is a better jean."
+              ]
+            },
+            { "type": "Divider" },
+            {
+              "type": "Text",
+              "children": [
+                "The fades are yours, and we want to see them. Post them and tag us on ",
+                {
+                  "type": "Link",
+                  "props": { "href": "https://instagram.com/hardpan" },
+                  "children": ["Instagram"]
+                },
+                "."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../../templates/care-email.tsx",
+    "id": "selvedge.CareEmail",
+    "version": "1.0.0",
+    "sha256": "ca2ad341397a2f5c3fc37c7616ff82c0e6bf53d8ace4fef31e258e023c2bc25b"
+  },
+  "values": {
+    "brand": "alcova",
+    "styleName": "Costa camp shirt",
+    "styleNumber": "AC-0307",
+    "season": "SS27",
+    "construction": "plain",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "linen",
+            "percent": 100,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "care": {
+      "wash": "40",
+      "cycle": "gentle",
+      "bleach": "non-chlorine",
+      "tumble": "low",
+      "natural": "line",
+      "iron": "high",
+      "dryclean": "P",
+      "wetclean": false
+    },
+    "origin": "portugal",
+    "markets": [
+      "UK",
+      "IT",
+      "ES"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "note": {
+      "fragment": {
+        "kind": "hyper-elements.fragment",
+        "version": 1,
+        "diagnostics": [],
+        "aborted": false,
+        "nodes": [
+          {
+            "type": "Column",
+            "style": {
+              "gap": {
+                "$token": "spacing.md"
+              }
+            },
+            "children": [
+              {
+                "type": "Heading",
+                "props": {
+                  "level": 2
+                },
+                "children": [
+                  "Let it live a little"
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Your Costa shirt was cut and sewn in Portugal for long days near the water. Wash it, hang it in the breeze, and let the creases stay. Linen should look lived in."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "It softens with every wash and every summer. No need to hurry it, or to press it flat unless you feel like it."
+                ]
+              },
+              {
+                "type": "Button",
+                "props": {
+                  "href": "https://alcova.example/linen-care"
+                },
+                "children": [
+                  "Read our linen care guide"
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "One for the next trip? ",
+                  {
+                    "type": "Link",
+                    "props": {
+                      "href": "https://alcova.example/costa-camp-shirt"
+                    },
+                    "children": [
+                      "Buy another Costa shirt"
+                    ]
+                  },
+                  "."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../../templates/care-email.tsx",
+    "id": "selvedge.CareEmail",
+    "version": "1.0.0",
+    "sha256": "ca2ad341397a2f5c3fc37c7616ff82c0e6bf53d8ace4fef31e258e023c2bc25b"
+  },
+  "values": {
+    "brand": "ullvik",
+    "styleName": "Skerry crew-neck",
+    "styleNumber": "UV-2041",
+    "season": "AW26",
+    "construction": "jersey",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "wool",
+            "percent": 85,
+            "organic": false,
+            "fromBamboo": false
+          },
+          {
+            "fibre": "polyamide",
+            "percent": 15,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      },
+      {
+        "part": "rib",
+        "fibres": [
+          {
+            "fibre": "wool",
+            "percent": 95,
+            "organic": false,
+            "fromBamboo": false
+          },
+          {
+            "fibre": "elastane",
+            "percent": 5,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "care": {
+      "wash": "30",
+      "cycle": "gentle",
+      "bleach": "no",
+      "tumble": "no",
+      "natural": "flat",
+      "iron": "medium",
+      "dryclean": "P",
+      "wetclean": false
+    },
+    "origin": "lithuania",
+    "rn": "RN 141250",
+    "markets": [
+      "US",
+      "UK",
+      "DE"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "note": {
+      "fragment": {
+        "kind": "hyper-elements.fragment",
+        "version": 1,
+        "diagnostics": [],
+        "aborted": false,
+        "nodes": [
+          {
+            "type": "Column",
+            "style": {
+              "gap": {
+                "$token": "spacing.md"
+              }
+            },
+            "children": [
+              {
+                "type": "Heading",
+                "props": {
+                  "level": 2
+                },
+                "children": [
+                  "Air it first"
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Merino rarely needs washing. Hang your Skerry by an open window overnight. By morning it is usually fresh again."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Wash it only when airing is not enough. Less washing means more years of wear."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Holes happen. Send it back and we will darn it for free. ",
+                  {
+                    "type": "Link",
+                    "props": {
+                      "href": "https://ullvik.example/mending"
+                    },
+                    "children": [
+                      "Our mending page"
+                    ]
+                  },
+                  " tells you how."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

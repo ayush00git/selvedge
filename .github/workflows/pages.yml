@@ -1,0 +1,30 @@
+# Publishes the care pages the labels' QR codes open, at https://ayush00git.github.io/selvedge/care/…
+# Needs GitHub Pages turned on once: Settings → Pages → Build and deployment → Source: GitHub Actions.
+name: Care pages
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run render
+      - run: npx tsx scripts/site.tsx
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out/site
+      - id: deployment
+        uses: actions/deploy-pages@v4

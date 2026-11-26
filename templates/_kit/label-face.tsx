@@ -16,11 +16,11 @@ import { LABEL, lineHeight, type Laid } from "./label.ts";
 import { qrPath } from "./qr.ts";
 import { Ribbon } from "./ribbon.tsx";
 import { CareSymbol } from "./symbols.tsx";
+import { r } from "./units.ts";
 
 /** The brand mark's size on the label, in mm: each name set as large as the 26 mm measure allows. */
 export const MARK_SIZE = { ullvik: 4.6, pipit: 6.4, alcova: 5.2, corrie: 6.4, lunaire: 5.6, hardpan: 5.4 } as const;
 
-const r = (v: number) => Math.round(v * 100) / 100;
 
 function Lines({ laid, k, ink }: { laid: Laid[]; k: number; ink: string }) {
   return (
@@ -88,7 +88,7 @@ export function LabelFront({ g, k, size }: { g: Garment; k: number; size: string
           </Text>
         </Row>
         <Text style={{ fontFamily: LABEL_FACE, fontWeight: 600, fontSize: r(LABEL.size * k), lineHeight: 1, color: ink, textAlign: "center" }}>{size}</Text>
-        <Ribbon fibres={g.ribbon} construction={g.v.construction} width={r(measure)} height={r(LABEL.ribbon * k)} ink={ink} pitch={0.9 * k} />
+        <Ribbon fibres={g.ribbon} construction={g.v.construction} width={r(measure)} height={r(LABEL.ribbon * k)} ink={luminance(ink) < luminance(brand.label.ground) ? ink : brand.label.ground} pitch={0.9 * k} />
         <Lines laid={g.plan.front} k={k} ink={ink} />
       </Column>
       <Seam k={k} ink={ink} />

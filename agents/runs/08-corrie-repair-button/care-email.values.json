@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../../templates/care-email.tsx",
+    "id": "selvedge.CareEmail",
+    "version": "1.0.0",
+    "sha256": "ca2ad341397a2f5c3fc37c7616ff82c0e6bf53d8ace4fef31e258e023c2bc25b"
+  },
+  "values": {
+    "brand": "corrie",
+    "styleName": "Stac shell jacket",
+    "styleNumber": "CR-5520",
+    "season": "AW26",
+    "construction": "plain",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "polyester",
+            "percent": 88,
+            "organic": false,
+            "fromBamboo": false
+          },
+          {
+            "fibre": "elastane",
+            "percent": 12,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      },
+      {
+        "part": "lining",
+        "fibres": [
+          {
+            "fibre": "polyester",
+            "percent": 100,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "care": {
+      "wash": "30",
+      "cycle": "gentle",
+      "bleach": "no",
+      "tumble": "low",
+      "natural": "drip",
+      "iron": "low",
+      "dryclean": "no",
+      "wetclean": false
+    },
+    "origin": "vietnam",
+    "rn": "RN 158822",
+    "ca": "CA 51907",
+    "markets": [
+      "US",
+      "CA",
+      "UK"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "note": {
+      "fragment": {
+        "kind": "hyper-elements.fragment",
+        "version": 1,
+        "diagnostics": [],
+        "aborted": false,
+        "nodes": [
+          {
+            "type": "Column",
+            "style": {
+              "gap": {
+                "$token": "spacing.md"
+              }
+            },
+            "children": [
+              {
+                "type": "Heading",
+                "props": {
+                  "level": 2
+                },
+                "children": [
+                  "From the repair bench"
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Shells get used hard. That is what they are for. A snagged sleeve or a zip that has stopped running is a reason to fix the jacket, not to replace it."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Our repair bench takes it from there. Book a slot, tell us what happened and where, and wash the jacket before you send it: a clean shell is easier to assess and easier to mend."
+                ]
+              },
+              {
+                "type": "Button",
+                "props": {
+                  "href": "https://corrie.example/repairs"
+                },
+                "children": [
+                  "Book a repair"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

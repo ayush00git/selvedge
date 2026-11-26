@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../../templates/care-email.tsx",
+    "id": "selvedge.CareEmail",
+    "version": "1.0.0",
+    "sha256": "ca2ad341397a2f5c3fc37c7616ff82c0e6bf53d8ace4fef31e258e023c2bc25b"
+  },
+  "values": {
+    "brand": "pipit",
+    "styleName": "Wren dungarees",
+    "styleNumber": "PP-1108",
+    "season": "SS27",
+    "construction": "twill",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "cotton",
+            "percent": 98,
+            "organic": true,
+            "fromBamboo": false
+          },
+          {
+            "fibre": "elastane",
+            "percent": 2,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "organicCertificate": {
+      "standard": "GOTS",
+      "licence": "CU-1048213"
+    },
+    "care": {
+      "wash": "40",
+      "cycle": "normal",
+      "bleach": "non-chlorine",
+      "tumble": "low",
+      "natural": "line",
+      "iron": "medium",
+      "dryclean": "no",
+      "wetclean": false
+    },
+    "origin": "portugal",
+    "ca": "CA 40218",
+    "markets": [
+      "UK",
+      "CA",
+      "FR"
+    ],
+    "sizes": [
+      "2Y",
+      "3Y",
+      "4Y",
+      "6Y",
+      "8Y",
+      "10Y"
+    ],
+    "accent": "#147f00",
+    "note": {
+      "fragment": {
+        "kind": "hyper-elements.fragment",
+        "version": 1,
+        "diagnostics": [],
+        "aborted": false,
+        "nodes": [
+          {
+            "type": "Column",
+            "style": {
+              "gap": {
+                "$token": "spacing.md"
+              }
+            },
+            "children": [
+              {
+                "type": "Heading",
+                "props": {
+                  "level": 2
+                },
+                "children": [
+                  "Made for the mud"
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Dungarees get the worst of it: knees, grass, lunch. These go in a normal 40° wash with everything else, so there is no need to sort them out or treat them gently."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Turn them inside out and do up the fastenings first, and the colour will hold for longer. A line dries them best; a low tumble is fine when you need them back by morning."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "When they are outgrown, wash them once more and pass them on. They are made to be worn by more than one child."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

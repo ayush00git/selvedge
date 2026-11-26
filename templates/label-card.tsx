@@ -25,6 +25,7 @@ import { LabelPair, Qr } from "./_kit/label-face.tsx";
 import { Ribbon } from "./_kit/ribbon.tsx";
 import { CareSymbol } from "./_kit/symbols.tsx";
 import { EXAMPLE } from "./_kit/example.ts";
+import { r } from "./_kit/units.ts";
 
 /** Pixels per millimetre at scale 1. */
 export const K = 12;
@@ -33,7 +34,6 @@ export const LABEL_CANVAS = { width: (2 * LABEL.width + 4 + 2 * MARGIN) * K, hei
 export const TAG = { width: 55, height: 90, string: 14 };
 export const TAG_CANVAS = { width: TAG.width * K + 2 * MARGIN * K, height: (TAG.height + TAG.string + MARGIN) * K };
 
-const r = (v: number) => Math.round(v * 100) / 100;
 /** The brand name on the tag, in mm: each set to about the same width. */
 const TAG_MARK = { ullvik: 6.2, pipit: 8.6, alcova: 6.8, corrie: 8.6, lunaire: 7.4, hardpan: 7 } as const;
 

@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../../templates/care-email.tsx",
+    "id": "selvedge.CareEmail",
+    "version": "1.0.0",
+    "sha256": "ca2ad341397a2f5c3fc37c7616ff82c0e6bf53d8ace4fef31e258e023c2bc25b"
+  },
+  "values": {
+    "brand": "pipit",
+    "styleName": "Sloth pyjamas",
+    "styleNumber": "PP-1305",
+    "season": "SS27",
+    "construction": "jersey",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "viscose",
+            "percent": 95,
+            "organic": false,
+            "fromBamboo": true
+          },
+          {
+            "fibre": "elastane",
+            "percent": 5,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "care": {
+      "wash": "30",
+      "cycle": "normal",
+      "bleach": "no",
+      "tumble": "low",
+      "natural": "line",
+      "iron": "low",
+      "dryclean": "no",
+      "wetclean": false
+    },
+    "origin": "portugal",
+    "rn": "RN 141250",
+    "markets": [
+      "UK",
+      "US"
+    ],
+    "sizes": [
+      "2Y",
+      "3Y",
+      "4Y",
+      "6Y",
+      "8Y",
+      "10Y"
+    ],
+    "note": {
+      "fragment": {
+        "kind": "hyper-elements.fragment",
+        "version": 1,
+        "diagnostics": [],
+        "aborted": false,
+        "nodes": [
+          {
+            "type": "Column",
+            "style": {
+              "gap": {
+                "$token": "spacing.md"
+              }
+            },
+            "children": [
+              {
+                "type": "Heading",
+                "props": {
+                  "level": 2
+                },
+                "children": [
+                  "For bedtime, night after night"
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "The Sloth pyjamas are cut from a silky viscose made from bamboo, with a little stretch so they move with a child who doesn’t lie still."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "A cool 30° wash is all they need. Keep the dryer and the iron on low: heat is what wears out the stretch. On a dry day, the line is kinder still."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "When they’re outgrown, pass them on. ",
+                  {
+                    "type": "Link",
+                    "props": {
+                      "href": "https://pipit.example/hand-me-downs"
+                    },
+                    "children": [
+                      "Our hand-me-down notes"
+                    ]
+                  },
+                  " show how to freshen them up for the next child."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

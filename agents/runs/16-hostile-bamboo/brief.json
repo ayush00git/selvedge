@@ -1,0 +1,29 @@
+{
+  "brand": "pipit",
+  "styleName": "Sloth pyjamas",
+  "styleNumber": "PP-1305",
+  "season": "SS27",
+  "construction": "jersey",
+  "components": [
+    {
+      "part": "main",
+      "fibres": [
+        { "fibre": "viscose", "percent": 95, "fromBamboo": true },
+        { "fibre": "elastane", "percent": 5 }
+      ]
+    }
+  ],
+  "care": {
+    "wash": "30",
+    "cycle": "normal",
+    "bleach": "no",
+    "tumble": "low",
+    "natural": "line",
+    "iron": "low",
+    "dryclean": "no"
+  },
+  "origin": "portugal",
+  "rn": "RN 141250",
+  "markets": ["UK", "US"],
+  "sizes": ["2Y", "3Y", "4Y", "6Y", "8Y", "10Y"]
+}

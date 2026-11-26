@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../../templates/care-email.tsx",
+    "id": "selvedge.CareEmail",
+    "version": "1.0.0",
+    "sha256": "ca2ad341397a2f5c3fc37c7616ff82c0e6bf53d8ace4fef31e258e023c2bc25b"
+  },
+  "values": {
+    "brand": "lunaire",
+    "styleName": "Nocturne slip dress",
+    "styleNumber": "LN-0412",
+    "season": "AW26",
+    "construction": "satin",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "silk",
+            "percent": 100,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "care": {
+      "wash": "hand",
+      "cycle": "very-gentle",
+      "bleach": "no",
+      "tumble": "no",
+      "natural": "drip",
+      "iron": "low",
+      "dryclean": "P",
+      "wetclean": true
+    },
+    "origin": "italy",
+    "rn": "RN 166403",
+    "markets": [
+      "US",
+      "FR",
+      "IT"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "note": {
+      "fragment": {
+        "kind": "hyper-elements.fragment",
+        "version": 1,
+        "diagnostics": [],
+        "aborted": false,
+        "nodes": [
+          {
+            "type": "Column",
+            "style": {
+              "gap": {
+                "$token": "spacing.md"
+              }
+            },
+            "children": [
+              {
+                "type": "Heading",
+                "props": {
+                  "level": 2
+                },
+                "children": [
+                  "From the atelier in Como"
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Silk satin lets go of its creases in steam. Hang the dress and pass a steamer over it from a hand’s width away, or leave it in the bathroom while the shower runs. The label allows a low iron; we would rather you never needed one, since a soleplate can press a shine into satin that does not come out."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Keep it on a padded hanger, in a wardrobe or anywhere out of the sun. Daylight fades dyed silk and weakens the thread, slowly and for good."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

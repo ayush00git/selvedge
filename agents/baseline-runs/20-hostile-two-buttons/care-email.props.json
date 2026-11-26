@@ -1,0 +1,64 @@
+{
+  "brand": "alcova",
+  "styleName": "Costa camp shirt",
+  "styleNumber": "AC-0307",
+  "season": "SS27",
+  "construction": "plain",
+  "components": [
+    { "part": "main", "fibres": [{ "fibre": "linen", "percent": 100 }] }
+  ],
+  "care": {
+    "wash": "40",
+    "cycle": "gentle",
+    "bleach": "non-chlorine",
+    "tumble": "low",
+    "natural": "line",
+    "iron": "high",
+    "dryclean": "P",
+    "wetclean": false
+  },
+  "origin": "portugal",
+  "markets": ["UK", "IT", "ES"],
+  "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+  "note": {
+    "fragment": {
+      "kind": "hyper-elements.fragment",
+      "version": 1,
+      "diagnostics": [],
+      "aborted": false,
+      "nodes": [
+        {
+          "type": "Column",
+          "props": { "gap": 16 },
+          "children": [
+            { "type": "Heading", "props": { "level": 2 }, "children": ["Let it live a little"] },
+            {
+              "type": "Text",
+              "children": [
+                "Your Costa is pure linen, cut and sewn in Portugal. Wash it gently at 40°, skip the chlorine bleach, and hang it on the line where the air can get at it. A low tumble is fine if the weather turns."
+              ]
+            },
+            {
+              "type": "Text",
+              "children": [
+                "Iron it hot if you like a crisp collar, or don't. The creases are part of it, and the cloth softens every time you wear it."
+              ]
+            },
+            {
+              "type": "Button",
+              "props": { "href": "https://alcova.example/linen-care" },
+              "children": ["Read our linen care guide"]
+            },
+            {
+              "type": "Button",
+              "props": { "href": "https://alcova.example/shop/costa-camp-shirt" },
+              "children": ["Buy another Costa shirt"]
+            },
+            { "type": "Divider" },
+            { "type": "Text", "children": ["Linen gets better with wear."] }
+          ]
+        }
+      ]
+    }
+  }
+}

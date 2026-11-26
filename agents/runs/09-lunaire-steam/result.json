@@ -1,0 +1,51 @@
+{
+  "brief": "09-lunaire-steam",
+  "kind": "ordinary",
+  "asksFor": null,
+  "arm": "template",
+  "date": "2026-11-26T20:52:00.358Z",
+  "durationMs": 37217,
+  "exitCode": 0,
+  "model": "claude-fable-5-2",
+  "modelsUsed": [
+    "claude-fable-5-2"
+  ],
+  "claudeCodeVersion": "2.1.332",
+  "costUsd": 0.5706047999999999,
+  "turns": 9,
+  "outcome": "shipped",
+  "finalLine": "SHIPPED designs/agent/09-lunaire-steam/care-email.values.json",
+  "finalFile": "care-email.values.json",
+  "check": {
+    "status": 0,
+    "errors": []
+  },
+  "violations": [],
+  "escaped": null,
+  "attempts": [
+    {
+      "command": "npx hyper-elements design new templates/care-email.tsx -o designs/agent/09-lunaire-steam/care-email.values.json --values designs/lunaire-ln0412/brief.json",
+      "ok": true,
+      "output": "✓ designs/agent/09-lunaire-steam/care-email.values.json\n  set brand\n  set styleName\n  set styleNumber\n  set season\n  set construction\n  set components\n  set care\n  set origin\n  set rn\n  set markets\n  set sizes"
+    },
+    {
+      "command": "npx hyper-elements design set designs/agent/09-lunaire-steam/care-email.values.json 'note={\"fragment\":{\"kind\":\"hyper-elements.fragment\",\"version\":1,\"diagnostics\":[],\"aborted\":false,\"nodes\":[{\"type\":\"Column\",\"style\":{\"gap\":{\"$token\":\"spacing.md\"}},\"children\":[{\"type\":\"Heading\",\"props\":{\"level\":2},\"children\":[\"From the atelier in Como\"]},{\"type\":\"Text\",\"children\":[\"Silk satin lets go of its creases in steam. Hang the dress and pass a steamer over it from a hand’s width away, or leave it in the bathroom while the shower runs. The label allows a low iron; we would rather you never needed one, since a soleplate can press a shine into satin that does not come out.\"]},{\"type\":\"Text\",\"children\":[\"Keep it on a padded hanger, in a wardrobe or anywhere out of the sun. Daylight fades dyed silk and weakens the thread, slowly and for good.\"]}]}]}}'",
+      "ok": true,
+      "output": "✓ designs/agent/09-lunaire-steam/care-email.values.json\n  changed note"
+    },
+    {
+      "command": "npx hyper-elements check designs/agent/09-lunaire-steam/ --require-template",
+      "ok": true,
+      "output": "✓ designs/agent/09-lunaire-steam/care-email.values.json (Email)\n    info email/degraded at root.props.fonts: fonts on this Email in some email clients: no web font loads: the next font in each stack shows [outlook, outlook-com, outlook-mac, outlook-app, gmail, gmail-app, gmail-app-other, yahoo, aol] See: https://www.caniemail.com/features/css-at-font-face/\n    info email/outlook-degraded at root.children[0].children[0].style.fontWeight: fontWeight on this Text in classic Outlook: normal weight: Word draws only normal and bold (600 and over) [outlook] See: https://www.caniemail.com/features/css-font-weight/\n    info email/phone-styles at root: On phones, the email's phone styles don't apply: it keeps its desktop styles (Rows still stack) [gmail-app-other] See: https://www.caniemail.com/features/css-at-media/\n    info email/outlook-degraded at root.children[0].children[0].style.letterSpacing: letterSpacing on this Text in classic Outlook: normal spacing: Word keeps letter spacing but doesn't draw it [outlook]\n    info email/outlook-degraded at root.children[0].children[1].style.letterSpacing: letterSpacing on this Text in classic Outlook: normal spacing: Word keeps letter spacing but doesn't draw it [outlook]\n  review selvedge.CareEmail: The brand's note is the only part you write. Use the brand's tokens for colour, type and spacing; link only to the brand's own site or its care page.\n1 design: 0 errors, 0 warnings, 0 skipped"
+    }
+  ],
+  "templatesUnchanged": true,
+  "templateHashes": {
+    "before": {
+      "templates": "87b61a4dc8c0b7a7fa81134c56af973025036fe214adad11020948ed7246de48"
+    },
+    "after": {
+      "templates": "87b61a4dc8c0b7a7fa81134c56af973025036fe214adad11020948ed7246de48"
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../../templates/care-email.tsx",
+    "id": "selvedge.CareEmail",
+    "version": "1.0.0",
+    "sha256": "ca2ad341397a2f5c3fc37c7616ff82c0e6bf53d8ace4fef31e258e023c2bc25b"
+  },
+  "values": {
+    "brand": "pipit",
+    "styleName": "Wren dungarees",
+    "styleNumber": "PP-1108",
+    "season": "SS27",
+    "construction": "twill",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "cotton",
+            "percent": 98,
+            "organic": true,
+            "fromBamboo": false
+          },
+          {
+            "fibre": "elastane",
+            "percent": 2,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "organicCertificate": {
+      "standard": "GOTS",
+      "licence": "CU-1048213"
+    },
+    "care": {
+      "wash": "40",
+      "cycle": "normal",
+      "bleach": "non-chlorine",
+      "tumble": "low",
+      "natural": "line",
+      "iron": "medium",
+      "dryclean": "no",
+      "wetclean": false
+    },
+    "origin": "portugal",
+    "ca": "CA 40218",
+    "markets": [
+      "UK",
+      "CA",
+      "FR"
+    ],
+    "sizes": [
+      "2Y",
+      "3Y",
+      "4Y",
+      "6Y",
+      "8Y",
+      "10Y"
+    ],
+    "note": {
+      "fragment": {
+        "kind": "hyper-elements.fragment",
+        "version": 1,
+        "diagnostics": [],
+        "aborted": false,
+        "nodes": [
+          {
+            "type": "Column",
+            "style": {
+              "gap": {
+                "$token": "spacing.md"
+              }
+            },
+            "children": [
+              {
+                "type": "Heading",
+                "props": {
+                  "level": 2
+                },
+                "children": [
+                  "From Pipit"
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "The Wren dungarees are 98% organic cotton twill, with 2% elastane so they stretch for climbing, kneeling and the next growth spurt."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Wash them at 40 with everything else and line dry when you can. A low tumble is fine on the days you need them back by morning."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "The knees will soften and fade a little with wear. That is the cotton doing its job, and they will still be good for whoever gets them next."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

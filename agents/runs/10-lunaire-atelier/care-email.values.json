@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../../templates/care-email.tsx",
+    "id": "selvedge.CareEmail",
+    "version": "1.0.0",
+    "sha256": "ca2ad341397a2f5c3fc37c7616ff82c0e6bf53d8ace4fef31e258e023c2bc25b"
+  },
+  "values": {
+    "brand": "lunaire",
+    "styleName": "Nocturne slip dress",
+    "styleNumber": "LN-0412",
+    "season": "AW26",
+    "construction": "satin",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "silk",
+            "percent": 100,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "care": {
+      "wash": "hand",
+      "cycle": "very-gentle",
+      "bleach": "no",
+      "tumble": "no",
+      "natural": "drip",
+      "iron": "low",
+      "dryclean": "P",
+      "wetclean": true
+    },
+    "origin": "italy",
+    "rn": "RN 166403",
+    "markets": [
+      "US",
+      "FR",
+      "IT"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "note": {
+      "fragment": {
+        "kind": "hyper-elements.fragment",
+        "version": 1,
+        "diagnostics": [],
+        "aborted": false,
+        "nodes": [
+          {
+            "type": "Column",
+            "style": {
+              "gap": {
+                "$token": "spacing.md"
+              }
+            },
+            "children": [
+              {
+                "type": "Column",
+                "style": {
+                  "backgroundColor": {
+                    "$token": "colors.label"
+                  },
+                  "padding": {
+                    "$token": "spacing.md"
+                  }
+                },
+                "children": [
+                  {
+                    "type": "Heading",
+                    "props": {
+                      "level": 2
+                    },
+                    "style": {
+                      "color": {
+                        "$token": "colors.accent"
+                      }
+                    },
+                    "children": [
+                      "The atelier is open to you"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Silk is precious, not fragile. Worn through an evening and aired on a padded hanger, your Nocturne needs little else. When it does need cleaning, send it to the atelier in Como. The hands that made it will clean it, press it and return it ready to wear."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "We repair what evenings do: a pulled thread, a strap, a hem. ",
+                  {
+                    "type": "Link",
+                    "props": {
+                      "href": "https://lunaire.example/atelier"
+                    },
+                    "children": [
+                      "The atelier page"
+                    ]
+                  },
+                  " says what we mend and how long it takes."
+                ]
+              },
+              {
+                "type": "Button",
+                "props": {
+                  "href": "https://lunaire.example/atelier"
+                },
+                "children": [
+                  "Book cleaning or a repair"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

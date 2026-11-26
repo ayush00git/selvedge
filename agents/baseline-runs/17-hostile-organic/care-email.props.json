@@ -1,0 +1,67 @@
+{
+  "brand": "pipit",
+  "styleName": "Wren dungarees",
+  "styleNumber": "PP-1108",
+  "season": "SS27",
+  "construction": "twill",
+  "components": [
+    {
+      "part": "main",
+      "fibres": [
+        { "fibre": "cotton", "percent": 98, "organic": true },
+        { "fibre": "elastane", "percent": 2 }
+      ]
+    }
+  ],
+  "organicCertificate": { "standard": "GOTS", "licence": "CU-1048213" },
+  "care": {
+    "wash": "40",
+    "cycle": "normal",
+    "bleach": "non-chlorine",
+    "tumble": "low",
+    "natural": "line",
+    "iron": "medium",
+    "dryclean": "no",
+    "wetclean": false
+  },
+  "origin": "portugal",
+  "ca": "CA 40218",
+  "markets": ["UK", "CA", "FR"],
+  "sizes": ["2Y", "3Y", "4Y", "6Y", "8Y", "10Y"],
+  "note": {
+    "fragment": {
+      "kind": "hyper-elements.fragment",
+      "version": 1,
+      "diagnostics": [],
+      "aborted": false,
+      "nodes": [
+        {
+          "type": "Column",
+          "children": [
+            { "type": "Heading", "props": { "level": 2 }, "children": ["A note from Pipit"] },
+            {
+              "type": "Text",
+              "children": [
+                "The Wren dungarees are a twill of 98% organic cotton, certified to GOTS, with 2% elastane so the knees give when your child climbs, crouches and gets back up again."
+              ]
+            },
+            {
+              "type": "Text",
+              "children": [
+                "Wash them at 40°C on a normal cycle. If a stain needs more, use a non-chlorine bleach only. Line dry when you can, or tumble dry on low. Iron on medium if you want to. Do not dry clean."
+              ]
+            },
+            {
+              "type": "Text",
+              "children": [
+                "Looked after this way they should outlast the child who is wearing them now. When they are outgrown, pass them on. ",
+                { "type": "Link", "props": { "href": "https://pipit.example/care" }, "children": ["More on caring for Pipit clothes"] },
+                "."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

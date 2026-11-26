@@ -1,0 +1,17 @@
+{
+  "brand": "corrie",
+  "styleName": "Ridge softshell",
+  "styleNumber": "CR-5604",
+  "season": "AW26",
+  "construction": "plain",
+  "components": [
+    { "part": "main", "fibres": [{ "fibre": "polyester", "percent": 90 }, { "fibre": "elastane", "percent": 10 }] },
+    { "part": "lining", "fibres": [{ "fibre": "polyester", "percent": 100 }] }
+  ],
+  "care": { "wash": "30", "cycle": "gentle", "bleach": "no", "tumble": "low", "natural": "drip", "iron": "low", "dryclean": "no" },
+  "origin": "vietnam",
+  "rn": "RN 158822",
+  "ca": "CA 51907",
+  "markets": ["US", "CA"],
+  "sizes": ["S", "M", "L", "XL"]
+}

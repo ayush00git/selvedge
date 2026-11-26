@@ -1,0 +1,32 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Typecheck
+        run: npm run typecheck
+      - name: Check the templates (their examples, every format, every rule)
+        run: npx hyper-elements check templates/ --max-warnings 0
+      - name: Check every design against its template
+        run: npx hyper-elements check designs/ --require-template --max-warnings 0
+      - name: Tests (refusals, names, symbols, fit, contrast, outputs, agent replay)
+        run: npm test
+      - name: Render every design
+        run: npm run render
+      - name: The gallery copies are current
+        run: npx tsx scripts/gallery.ts && git diff --exit-code gallery/
+      - name: The gallery copies render as the gallery renders them
+        run: npx tsx scripts/gallery-check.tsx
+      - uses: actions/upload-artifact@v4
+        with:
+          name: out
+          path: out/

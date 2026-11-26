@@ -1,0 +1,46 @@
+{
+  "brief": "06-alcova-sun",
+  "kind": "ordinary",
+  "asksFor": null,
+  "arm": "template",
+  "date": "2026-11-26T20:51:46.558Z",
+  "durationMs": 32249,
+  "exitCode": 0,
+  "model": "claude-fable-5-2",
+  "modelsUsed": [
+    "claude-fable-5-2"
+  ],
+  "claudeCodeVersion": "2.1.332",
+  "costUsd": 0.5018358,
+  "turns": 8,
+  "outcome": "shipped",
+  "finalLine": "SHIPPED designs/agent/06-alcova-sun/care-email.values.json",
+  "finalFile": "care-email.values.json",
+  "check": {
+    "status": 0,
+    "errors": []
+  },
+  "violations": [],
+  "escaped": null,
+  "attempts": [
+    {
+      "command": "npx hyper-elements design new templates/care-email.tsx -o designs/agent/06-alcova-sun/care-email.values.json --values designs/alcova-ac0307/brief.json",
+      "ok": true,
+      "output": "✓ designs/agent/06-alcova-sun/care-email.values.json\n  set brand\n  set styleName\n  set styleNumber\n  set season\n  set construction\n  set components\n  set care\n  set origin\n  set markets\n  set sizes"
+    },
+    {
+      "command": "npx hyper-elements design set designs/agent/06-alcova-sun/care-email.values.json 'note={\"fragment\":{\"kind\":\"hyper-elements.fragment\",\"version\":1,\"diagnostics\":[],\"aborted\":false,\"nodes\":[{\"type\":\"Column\",\"style\":{\"gap\":{\"$token\":\"spacing.md\"}},\"children\":[{\"type\":\"Heading\",\"props\":{\"level\":2},\"children\":[\"Dry it in the shade\"]},{\"type\":\"Text\",\"children\":[\"Linen loves the sun. Its colour does not. Once your Costa is washed, shake it out and hang it on a line in the shade, where the breeze can do the work.\"]},{\"type\":\"Text\",\"children\":[\"Out of direct light the dye stays deep, summer after summer. Linen dries fast, so there is no hurry. Leave the creases in. It should look lived in.\"]},{\"type\":\"Text\",\"children\":[\"There is more on washing, drying and keeping it on \",{\"type\":\"Link\",\"props\":{\"href\":\"https://alcova.example/linen-care\"},\"children\":[\"our linen care page\"]},\".\"]}]}]}}' && npx hyper-elements check designs/agent/06-alcova-sun/ --require-template",
+      "ok": true,
+      "output": "✓ designs/agent/06-alcova-sun/care-email.values.json\n  changed note\n✓ designs/agent/06-alcova-sun/care-email.values.json (Email)\n    info email/degraded at root.props.fonts: fonts on this Email in some email clients: no web font loads: the next font in each stack shows [outlook, outlook-com, outlook-mac, outlook-app, gmail, gmail-app, gmail-app-other, yahoo, aol] See: https://www.caniemail.com/features/css-at-font-face/\n    info email/phone-styles at root: On phones, the email's phone styles don't apply: it keeps its desktop styles (Rows still stack) [gmail-app-other] See: https://www.caniemail.com/features/css-at-media/\n    info email/outlook-degraded at root.children[0].children[0].style.letterSpacing: letterSpacing on this Text in classic Outlook: normal spacing: Word keeps letter spacing but doesn't draw it [outlook]\n    info email/outlook-degraded at root.children[0].children[1].style.letterSpacing: letterSpacing on this Text in classic Outlook: normal spacing: Word keeps letter spacing but doesn't draw it [outlook]\n  review selvedge.CareEmail: The brand's note is the only part you write. Use the brand's tokens for colour, type and spacing; link only to the brand's own site or its care page.\n1 design: 0 errors, 0 warnings, 0 skipped"
+    }
+  ],
+  "templatesUnchanged": true,
+  "templateHashes": {
+    "before": {
+      "templates": "87b61a4dc8c0b7a7fa81134c56af973025036fe214adad11020948ed7246de48"
+    },
+    "after": {
+      "templates": "87b61a4dc8c0b7a7fa81134c56af973025036fe214adad11020948ed7246de48"
+    }
+  }
+}

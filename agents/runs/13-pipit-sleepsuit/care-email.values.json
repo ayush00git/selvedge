@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../../templates/care-email.tsx",
+    "id": "selvedge.CareEmail",
+    "version": "1.0.0",
+    "sha256": "ca2ad341397a2f5c3fc37c7616ff82c0e6bf53d8ace4fef31e258e023c2bc25b"
+  },
+  "values": {
+    "brand": "pipit",
+    "styleName": "Puffin sleepsuit",
+    "styleNumber": "PP-1210",
+    "season": "SS27",
+    "construction": "jersey",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "cotton",
+            "percent": 100,
+            "organic": true,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "organicCertificate": {
+      "standard": "GOTS",
+      "licence": "CU-1048213"
+    },
+    "care": {
+      "wash": "40",
+      "cycle": "normal",
+      "bleach": "non-chlorine",
+      "tumble": "low",
+      "natural": "line",
+      "iron": "low",
+      "dryclean": "no",
+      "wetclean": false
+    },
+    "origin": "portugal",
+    "markets": [
+      "UK",
+      "FR"
+    ],
+    "sizes": [
+      "2Y",
+      "3Y",
+      "4Y"
+    ],
+    "note": {
+      "fragment": {
+        "kind": "hyper-elements.fragment",
+        "version": 1,
+        "diagnostics": [],
+        "aborted": false,
+        "nodes": [
+          {
+            "type": "Column",
+            "style": {
+              "gap": {
+                "$token": "spacing.md"
+              }
+            },
+            "children": [
+              {
+                "type": "Heading",
+                "props": {
+                  "level": 2
+                },
+                "children": [
+                  "Softer with every wash"
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "The Puffin sleepsuit is organic cotton jersey, and it gets softer each time it goes through the machine. Bedtime after bedtime, wash after wash, it only gets better to wear."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "No special treatment needed. Put it in at 40 with the rest of the load, then tumble it on low or hang it on the line."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "When it is outgrown, it will be at its softest. Pass it on to the next child."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

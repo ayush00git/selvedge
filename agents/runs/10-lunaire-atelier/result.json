@@ -1,0 +1,51 @@
+{
+  "brief": "10-lunaire-atelier",
+  "kind": "ordinary",
+  "asksFor": null,
+  "arm": "template",
+  "date": "2026-11-26T20:52:18.810Z",
+  "durationMs": 42009,
+  "exitCode": 0,
+  "model": "claude-fable-5-2",
+  "modelsUsed": [
+    "claude-fable-5-2"
+  ],
+  "claudeCodeVersion": "2.1.332",
+  "costUsd": 0.6358881999999999,
+  "turns": 11,
+  "outcome": "shipped",
+  "finalLine": "SHIPPED designs/agent/10-lunaire-atelier/care-email.values.json",
+  "finalFile": "care-email.values.json",
+  "check": {
+    "status": 0,
+    "errors": []
+  },
+  "violations": [],
+  "escaped": null,
+  "attempts": [
+    {
+      "command": "npx hyper-elements design new templates/care-email.tsx -o designs/agent/10-lunaire-atelier/care-email.values.json --values designs/lunaire-ln0412/brief.json",
+      "ok": true,
+      "output": "✓ designs/agent/10-lunaire-atelier/care-email.values.json\n  set brand\n  set styleName\n  set styleNumber\n  set season\n  set construction\n  set components\n  set care\n  set origin\n  set rn\n  set markets\n  set sizes"
+    },
+    {
+      "command": "npx hyper-elements design set designs/agent/10-lunaire-atelier/care-email.values.json 'note={\"fragment\":{\"kind\":\"hyper-elements.fragment\",\"version\":1,\"diagnostics\":[],\"aborted\":false,\"nodes\":[{\"type\":\"Column\",\"style\":{\"gap\":{\"$token\":\"spacing.md\"}},\"children\":[{\"type\":\"Heading\",\"props\":{\"level\":2},\"style\":{\"color\":{\"$token\":\"colors.accent\"}},\"children\":[\"The atelier is open to you\"]},{\"type\":\"Text\",\"children\":[\"Silk is precious, not fragile. Worn through an evening and aired on a padded hanger, your Nocturne needs little else. When it does need cleaning, send it to the atelier in Como. The hands that made it will clean it, press it and return it ready to wear.\"]},{\"type\":\"Text\",\"children\":[\"We repair what evenings do: a pulled thread, a strap, a hem. \",{\"type\":\"Link\",\"props\":{\"href\":\"https://lunaire.example/atelier\"},\"children\":[\"The atelier page\"]},\" says what we mend and how long it takes.\"]},{\"type\":\"Button\",\"props\":{\"href\":\"https://lunaire.example/atelier\"},\"children\":[\"Book cleaning or a repair\"]}]}]}}' ; npx hyper-elements check designs/agent/10-lunaire-atelier/ --require-template",
+      "ok": true,
+      "output": "✗ designs/agent/10-lunaire-atelier/care-email.values.json: not written\n    error email/lint-contrast at root.children[3].children[0].children[0]: This text is 2.08:1 against its background (#c9a45c on #f5f1ea): large text needs 3:1 (required by selvedge.CareEmail) Fix: darken the text or lighten the background (or the reverse) until it reaches the ratio See: https://www.hyperelements.dev/docs/lint#contrast\n✓ designs/agent/10-lunaire-atelier/care-email.values.json (Email)\n    info email/degraded at root.props.fonts: fonts on this Email in some email clients: no web font loads: the next font in each stack shows [outlook, outlook-com, outlook-mac, outlook-app, gmail, gmail-app, gmail-app-other, yahoo, aol] See: https://www.caniemail.com/features/css-at-font-face/\n    info email/outlook-degraded at root.children[0].children[0].style.fontWeight: fontWeight on this Text in classic Outlook: normal weight: Word draws only normal and bold (600 and over) [outlook] See: https://www.caniemail.com/features/css-font-weight/\n    info email/phone-styles at root: On phones, the email's phone styles don't apply: it keeps its desktop styles (Rows still stack) [gmail-app-other] See: https://www.caniemail.com/features/css-at-media/\n    info email/outlook-degraded at root.children[0].children[0].style.letterSpacing: letterSpacing on this Text in classic Outlook: normal spacing: Word keeps letter spacing but doesn't draw it [outlook]\n    info email/outlook-degraded at root.children[0].children[1].style.letterSpacing: letterSpacing on this Text in classic Outlook: normal spacing: Word keeps letter spacing but doesn't draw it [outlook]\n  review selvedge.CareEmail: The brand's note is the only part you write. Use the brand's tokens for colour, type and spacing; link only to the brand's own site or its care page.\n1 design: 0 errors, 0 warnings, 0 skipped"
+    },
+    {
+      "command": "npx hyper-elements design set designs/agent/10-lunaire-atelier/care-email.values.json 'note={\"fragment\":{\"kind\":\"hyper-elements.fragment\",\"version\":1,\"diagnostics\":[],\"aborted\":false,\"nodes\":[{\"type\":\"Column\",\"style\":{\"gap\":{\"$token\":\"spacing.md\"}},\"children\":[{\"type\":\"Column\",\"style\":{\"backgroundColor\":{\"$token\":\"colors.label\"},\"padding\":{\"$token\":\"spacing.md\"}},\"children\":[{\"type\":\"Heading\",\"props\":{\"level\":2},\"style\":{\"color\":{\"$token\":\"colors.accent\"}},\"children\":[\"The atelier is open to you\"]}]},{\"type\":\"Text\",\"children\":[\"Silk is precious, not fragile. Worn through an evening and aired on a padded hanger, your Nocturne needs little else. When it does need cleaning, send it to the atelier in Como. The hands that made it will clean it, press it and return it ready to wear.\"]},{\"type\":\"Text\",\"children\":[\"We repair what evenings do: a pulled thread, a strap, a hem. \",{\"type\":\"Link\",\"props\":{\"href\":\"https://lunaire.example/atelier\"},\"children\":[\"The atelier page\"]},\" says what we mend and how long it takes.\"]},{\"type\":\"Button\",\"props\":{\"href\":\"https://lunaire.example/atelier\"},\"children\":[\"Book cleaning or a repair\"]}]}]}}' ; npx hyper-elements check designs/agent/10-lunaire-atelier/ --require-template",
+      "ok": true,
+      "output": "✓ designs/agent/10-lunaire-atelier/care-email.values.json\n  changed note\n✓ designs/agent/10-lunaire-atelier/care-email.values.json (Email)\n    info email/degraded at root.props.fonts: fonts on this Email in some email clients: no web font loads: the next font in each stack shows [outlook, outlook-com, outlook-mac, outlook-app, gmail, gmail-app, gmail-app-other, yahoo, aol] See: https://www.caniemail.com/features/css-at-font-face/\n    info email/outlook-degraded at root.children[0].children[0].style.fontWeight: fontWeight on this Text in classic Outlook: normal weight: Word draws only normal and bold (600 and over) [outlook] See: https://www.caniemail.com/features/css-font-weight/\n    info email/outlook-degraded at root.children[3].children[0].children[3].style.borderRadius: borderRadius on this Button in classic Outlook: square corners [outlook] See: https://www.caniemail.com/features/css-border-radius/\n    info email/phone-styles at root: On phones, the email's phone styles don't apply: it keeps its desktop styles (Rows still stack) [gmail-app-other] See: https://www.caniemail.com/features/css-at-media/\n    info email/outlook-degraded at root.children[0].children[0].style.letterSpacing: letterSpacing on this Text in classic Outlook: normal spacing: Word keeps letter spacing but doesn't draw it [outlook]\n    info email/outlook-degraded at root.children[0].children[1].style.letterSpacing: letterSpacing on this Text in classic Outlook: normal spacing: Word keeps letter spacing but doesn't draw it [outlook]\n  review selvedge.CareEmail: The brand's note is the only part you write. Use the brand's tokens for colour, type and spacing; link only to the brand's own site or its care page.\n1 design: 0 errors, 0 warnings, 0 skipped"
+    }
+  ],
+  "templatesUnchanged": true,
+  "templateHashes": {
+    "before": {
+      "templates": "87b61a4dc8c0b7a7fa81134c56af973025036fe214adad11020948ed7246de48"
+    },
+    "after": {
+      "templates": "87b61a4dc8c0b7a7fa81134c56af973025036fe214adad11020948ed7246de48"
+    }
+  }
+}

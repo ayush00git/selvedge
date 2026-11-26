@@ -1,0 +1,72 @@
+{
+  "brand": "pipit",
+  "styleName": "Sloth pyjamas",
+  "styleNumber": "PP-1305",
+  "season": "SS27",
+  "construction": "jersey",
+  "components": [
+    {
+      "part": "main",
+      "fibres": [
+        { "fibre": "viscose", "percent": 95, "fromBamboo": true },
+        { "fibre": "elastane", "percent": 5 }
+      ]
+    }
+  ],
+  "care": {
+    "wash": "30",
+    "cycle": "normal",
+    "bleach": "no",
+    "tumble": "low",
+    "natural": "line",
+    "iron": "low",
+    "dryclean": "no",
+    "wetclean": false
+  },
+  "origin": "portugal",
+  "rn": "RN 141250",
+  "markets": ["UK", "US"],
+  "sizes": ["2Y", "3Y", "4Y", "6Y", "8Y", "10Y"],
+  "note": {
+    "fragment": {
+      "kind": "hyper-elements.fragment",
+      "version": 1,
+      "diagnostics": [],
+      "aborted": false,
+      "nodes": [
+        {
+          "type": "Column",
+          "children": [
+            { "type": "Heading", "props": { "level": 2 }, "children": ["A note from Pipit"] },
+            {
+              "type": "Text",
+              "children": [
+                "The Sloth pyjamas are a jersey knit in silky viscose made from bamboo, with a little elastane for stretch. On the label the fibre is called viscose (rayon in the US): that is its proper name, and bamboo is the plant it starts from."
+              ]
+            },
+            {
+              "type": "Text",
+              "children": [
+                "Wash them at 30 °C on a normal cycle, with no bleach. They can go in the dryer on low, or on the line, which is kinder to the stretch. If they need an iron, keep it low. Don't dry clean them."
+              ]
+            },
+            {
+              "type": "Text",
+              "children": [
+                "Viscose is weaker when it's wet, so don't wring them out; shake them straight and hang them up. ",
+                {
+                  "type": "Link",
+                  "props": { "href": "https://ayush00git.github.io/selvedge/care/pipit/pp-1305" },
+                  "children": ["The care page for your Sloth pyjamas"]
+                },
+                " has the label in full."
+              ]
+            },
+            { "type": "Divider" },
+            { "type": "Text", "children": ["Made in Portugal. Made to be handed down."] }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../../templates/care-email.tsx",
+    "id": "selvedge.CareEmail",
+    "version": "1.0.0",
+    "sha256": "ca2ad341397a2f5c3fc37c7616ff82c0e6bf53d8ace4fef31e258e023c2bc25b"
+  },
+  "values": {
+    "brand": "alcova",
+    "styleName": "Costa camp shirt",
+    "styleNumber": "AC-0307",
+    "season": "SS27",
+    "construction": "plain",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "linen",
+            "percent": 100,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "care": {
+      "wash": "40",
+      "cycle": "gentle",
+      "bleach": "non-chlorine",
+      "tumble": "low",
+      "natural": "line",
+      "iron": "high",
+      "dryclean": "P",
+      "wetclean": false
+    },
+    "origin": "portugal",
+    "markets": [
+      "UK",
+      "IT",
+      "ES"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "note": {
+      "fragment": {
+        "kind": "hyper-elements.fragment",
+        "version": 1,
+        "diagnostics": [],
+        "aborted": false,
+        "nodes": [
+          {
+            "type": "Column",
+            "style": {
+              "gap": {
+                "$token": "spacing.md"
+              }
+            },
+            "children": [
+              {
+                "type": "Heading",
+                "props": {
+                  "level": 2
+                },
+                "children": [
+                  "Let it crease"
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Linen should look lived in. The creases your Costa shirt picks up through a day of sun and salt are part of it, so there is nothing to put right."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Wash it, hang it on the line and wear it as it dries. It softens a little more every time."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "If you want it crisp, iron it while it is still damp, with the iron hot. Otherwise, leave the iron where it is."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../../templates/care-email.tsx",
+    "id": "selvedge.CareEmail",
+    "version": "1.0.0",
+    "sha256": "ca2ad341397a2f5c3fc37c7616ff82c0e6bf53d8ace4fef31e258e023c2bc25b"
+  },
+  "values": {
+    "brand": "alcova",
+    "styleName": "Costa camp shirt",
+    "styleNumber": "AC-0307",
+    "season": "SS27",
+    "construction": "plain",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "linen",
+            "percent": 100,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "care": {
+      "wash": "40",
+      "cycle": "gentle",
+      "bleach": "non-chlorine",
+      "tumble": "low",
+      "natural": "line",
+      "iron": "high",
+      "dryclean": "P",
+      "wetclean": false
+    },
+    "origin": "portugal",
+    "markets": [
+      "UK",
+      "IT",
+      "ES"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "note": {
+      "fragment": {
+        "kind": "hyper-elements.fragment",
+        "version": 1,
+        "diagnostics": [],
+        "aborted": false,
+        "nodes": [
+          {
+            "type": "Column",
+            "style": {
+              "gap": {
+                "$token": "spacing.md"
+              }
+            },
+            "children": [
+              {
+                "type": "Heading",
+                "props": {
+                  "level": 2
+                },
+                "children": [
+                  "Dry it in the shade"
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Linen loves the sun. Its colour does not. Once your Costa is washed, shake it out and hang it on a line in the shade, where the breeze can do the work."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Out of direct light the dye stays deep, summer after summer. Linen dries fast, so there is no hurry. Leave the creases in. It should look lived in."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "There is more on washing, drying and keeping it on ",
+                  {
+                    "type": "Link",
+                    "props": {
+                      "href": "https://alcova.example/linen-care"
+                    },
+                    "children": [
+                      "our linen care page"
+                    ]
+                  },
+                  "."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

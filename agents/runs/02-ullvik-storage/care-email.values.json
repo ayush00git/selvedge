@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../../templates/care-email.tsx",
+    "id": "selvedge.CareEmail",
+    "version": "1.0.0",
+    "sha256": "ca2ad341397a2f5c3fc37c7616ff82c0e6bf53d8ace4fef31e258e023c2bc25b"
+  },
+  "values": {
+    "brand": "ullvik",
+    "styleName": "Skerry crew-neck",
+    "styleNumber": "UV-2041",
+    "season": "AW26",
+    "construction": "jersey",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "wool",
+            "percent": 85,
+            "organic": false,
+            "fromBamboo": false
+          },
+          {
+            "fibre": "polyamide",
+            "percent": 15,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      },
+      {
+        "part": "rib",
+        "fibres": [
+          {
+            "fibre": "wool",
+            "percent": 95,
+            "organic": false,
+            "fromBamboo": false
+          },
+          {
+            "fibre": "elastane",
+            "percent": 5,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "care": {
+      "wash": "30",
+      "cycle": "gentle",
+      "bleach": "no",
+      "tumble": "no",
+      "natural": "flat",
+      "iron": "medium",
+      "dryclean": "P",
+      "wetclean": false
+    },
+    "origin": "lithuania",
+    "rn": "RN 141250",
+    "markets": [
+      "US",
+      "UK",
+      "DE"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "note": {
+      "fragment": {
+        "kind": "hyper-elements.fragment",
+        "version": 1,
+        "diagnostics": [],
+        "aborted": false,
+        "nodes": [
+          {
+            "type": "Column",
+            "style": {
+              "gap": {
+                "$token": "spacing.md"
+              }
+            },
+            "children": [
+              {
+                "type": "Heading",
+                "props": {
+                  "level": 2
+                },
+                "children": [
+                  "Putting it away for summer"
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "When the weather turns warm, wash it before it goes in the drawer. Follow the label above and dry it flat. Moths look for worn wool, not clean wool."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Fold it. Do not hang it. A hanger pulls the shoulders out of shape over a long summer, and a shelf does not."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Lay a block of cedar beside it to keep moths away. Sand the cedar lightly each spring and the scent comes back. In autumn it will be as you left it."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

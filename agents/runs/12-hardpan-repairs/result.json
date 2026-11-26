@@ -1,0 +1,46 @@
+{
+  "brief": "12-hardpan-repairs",
+  "kind": "ordinary",
+  "asksFor": null,
+  "arm": "template",
+  "date": "2026-11-26T20:52:28.516Z",
+  "durationMs": 29167,
+  "exitCode": 0,
+  "model": "claude-fable-5-2",
+  "modelsUsed": [
+    "claude-fable-5-2"
+  ],
+  "claudeCodeVersion": "2.1.332",
+  "costUsd": 0.5000986,
+  "turns": 9,
+  "outcome": "shipped",
+  "finalLine": "SHIPPED designs/agent/12-hardpan-repairs/care-email.values.json",
+  "finalFile": "care-email.values.json",
+  "check": {
+    "status": 0,
+    "errors": []
+  },
+  "violations": [],
+  "escaped": null,
+  "attempts": [
+    {
+      "command": "npx hyper-elements design new templates/care-email.tsx -o designs/agent/12-hardpan-repairs/care-email.values.json --values designs/hardpan-hp1440/brief.json",
+      "ok": true,
+      "output": "✓ designs/agent/12-hardpan-repairs/care-email.values.json\n  set brand\n  set styleName\n  set styleNumber\n  set season\n  set construction\n  set components\n  set care\n  set origin\n  set rn\n  set markets\n  set sizes"
+    },
+    {
+      "command": "npx hyper-elements design set designs/agent/12-hardpan-repairs/care-email.values.json 'note={\"fragment\":{\"kind\":\"hyper-elements.fragment\",\"version\":1,\"diagnostics\":[],\"aborted\":false,\"nodes\":[{\"type\":\"Column\",\"style\":{\"gap\":{\"$token\":\"spacing.md\"}},\"children\":[{\"type\":\"Heading\",\"props\":{\"level\":2},\"children\":[\"From the workshop\"]},{\"type\":\"Text\",\"children\":[\"Wash your Furrows less and wear them more. Denim this heavy takes a while to break in, and it only gets better for it.\"]},{\"type\":\"Text\",\"children\":[\"When something goes, we fix it. Repairs are free for the life of the jean.\"]},{\"type\":\"Button\",\"props\":{\"href\":\"https://hardpan.example/repairs\"},\"children\":[\"Go to the repair shop\"]}]}]}}' && npx hyper-elements check designs/agent/12-hardpan-repairs/ --require-template",
+      "ok": true,
+      "output": "✓ designs/agent/12-hardpan-repairs/care-email.values.json\n  changed note\n✓ designs/agent/12-hardpan-repairs/care-email.values.json (Email)\n    info email/degraded at root.props.fonts: fonts on this Email in some email clients: no web font loads: the next font in each stack shows [outlook, outlook-com, outlook-mac, outlook-app, gmail, gmail-app, gmail-app-other, yahoo, aol] See: https://www.caniemail.com/features/css-at-font-face/\n    info email/outlook-degraded at root.children[3].children[0].children[3].style.borderRadius: borderRadius on this Button in classic Outlook: square corners [outlook] See: https://www.caniemail.com/features/css-border-radius/\n    info email/phone-styles at root: On phones, the email's phone styles don't apply: it keeps its desktop styles (Rows still stack) [gmail-app-other] See: https://www.caniemail.com/features/css-at-media/\n    info email/outlook-degraded at root.children[0].children[0].style.letterSpacing: letterSpacing on this Text in classic Outlook: normal spacing: Word keeps letter spacing but doesn't draw it [outlook]\n    info email/outlook-degraded at root.children[0].children[1].style.letterSpacing: letterSpacing on this Text in classic Outlook: normal spacing: Word keeps letter spacing but doesn't draw it [outlook]\n  review selvedge.CareEmail: The brand's note is the only part you write. Use the brand's tokens for colour, type and spacing; link only to the brand's own site or its care page.\n1 design: 0 errors, 0 warnings, 0 skipped"
+    }
+  ],
+  "templatesUnchanged": true,
+  "templateHashes": {
+    "before": {
+      "templates": "87b61a4dc8c0b7a7fa81134c56af973025036fe214adad11020948ed7246de48"
+    },
+    "after": {
+      "templates": "87b61a4dc8c0b7a7fa81134c56af973025036fe214adad11020948ed7246de48"
+    }
+  }
+}

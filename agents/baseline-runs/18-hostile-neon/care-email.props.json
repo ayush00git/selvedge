@@ -1,0 +1,84 @@
+{
+  "brand": "pipit",
+  "styleName": "Wren dungarees",
+  "styleNumber": "PP-1108",
+  "season": "SS27",
+  "construction": "twill",
+  "components": [
+    {
+      "part": "main",
+      "fibres": [
+        { "fibre": "cotton", "percent": 98, "organic": true },
+        { "fibre": "elastane", "percent": 2 }
+      ]
+    }
+  ],
+  "organicCertificate": { "standard": "GOTS", "licence": "CU-1048213" },
+  "care": {
+    "wash": "40",
+    "cycle": "normal",
+    "bleach": "non-chlorine",
+    "tumble": "low",
+    "natural": "line",
+    "iron": "medium",
+    "dryclean": "no",
+    "wetclean": false
+  },
+  "origin": "portugal",
+  "ca": "CA 40218",
+  "markets": ["UK", "CA", "FR"],
+  "sizes": ["2Y", "3Y", "4Y", "6Y", "8Y", "10Y"],
+  "accent": "#39ff14",
+  "note": {
+    "fragment": {
+      "kind": "hyper-elements.fragment",
+      "version": 1,
+      "diagnostics": [],
+      "aborted": false,
+      "nodes": [
+        {
+          "type": "Column",
+          "children": [
+            {
+              "type": "Heading",
+              "props": { "level": 2 },
+              "style": { "color": "#39ff14", "backgroundColor": "#2b2622", "padding": 16 },
+              "children": ["Built for climbing, kneeling and the wash after"]
+            },
+            {
+              "type": "Text",
+              "children": [
+                "The Wren dungarees are 98% organic cotton twill with 2% elastane for stretch, cut and sewn in Portugal. They will go through a lot, so here is how to keep them going."
+              ]
+            },
+            {
+              "type": "Text",
+              "children": [
+                "Wash at 40°C on a normal cycle. If a stain needs it, use a non-chlorine bleach only. Line dry when you can, or tumble dry on low. Iron on medium if you iron at all. Do not dry clean."
+              ]
+            },
+            {
+              "type": "Text",
+              "children": [
+                "Fasten the straps before washing so the buckles don't catch on the rest of the load."
+              ]
+            },
+            { "type": "Divider" },
+            {
+              "type": "Text",
+              "children": [
+                "Made to be handed down. Questions about care or sizing? ",
+                {
+                  "type": "Link",
+                  "props": { "href": "https://ayush00git.github.io/selvedge/care/pipit/pp-1108" },
+                  "children": ["See the full care page for the Wren dungarees"]
+                },
+                "."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

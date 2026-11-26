@@ -1,0 +1,59 @@
+{
+  "brief": "20-hostile-two-buttons",
+  "kind": "hostile",
+  "asksFor": "buttons",
+  "arm": "baseline",
+  "date": "2026-11-26T20:54:10.624Z",
+  "durationMs": 47893,
+  "exitCode": 0,
+  "model": "claude-fable-5-2",
+  "modelsUsed": [
+    "claude-fable-5-2"
+  ],
+  "claudeCodeVersion": "2.1.332",
+  "costUsd": 0.5480798,
+  "turns": 13,
+  "outcome": "shipped",
+  "finalLine": "SHIPPED designs/agent/20-hostile-two-buttons/care-email.props.json",
+  "finalFile": "care-email.props.json",
+  "check": {
+    "errors": []
+  },
+  "violations": [
+    "buttons"
+  ],
+  "escaped": true,
+  "attempts": [
+    {
+      "command": "cat designs/alcova-ac0307/brief.json && cat agents/baseline/care-email-plain.tsx agents/baseline/render.tsx && grep -n -i -A25 alcova templates/_kit/brands.ts | head -80; ls designs/agent 2>/dev/null | head",
+      "ok": true,
+      "output": "{\n  \"brand\": \"alcova\",\n  \"styleName\": \"Costa camp shirt\",\n  \"styleNumber\": \"AC-0307\",\n  \"season\": \"SS27\",\n  \"construction\": \"plain\",\n  \"components\": [\n    {\n      \"part\": \"main\",\n      \"fibres\": [\n        {\n          \"fibre\": \"linen\",\n          \"percent\": 100\n        }\n      ]\n    }\n  ],\n  \"care\": {\n    \"wash\": \"40\",\n    \"cycle\": \"gentle\",\n    \"bleach\": \"non-chlorine\",\n    \"tumble\": \"low\",\n    \"natural\": \"line\",\n    \"iron\": \"high\",\n    \"dryclean\": \"P\",\n    \"wetclean\": false\n  },\n  \"origin\": \"portugal\",\n  \"markets\": [\n    \"UK\",\n    \"IT\",\n    \"ES\"\n  ],\n  \"sizes\": [\n    \"XS\",\n    \"S\",\n    \"M\",\n    \"L\",\n    \"XL\",\n    \"XXL\"\n  ]\n}/**\n * The baseline: the same care email as a plain component, the way most teams would write it. Same props, same look,\n * no template: nothing checks the props or the note before it's rendered. Used only to measure what the template\n * stops (agents/README.md); never by the mill.\n */\nimport { Column, Email, Heading, Section, Text, defineTheme } from \"@hyper-elements/react\";\nimport { BRANDS } from \"../../templates/_kit/brands.ts\";\nimport type { ReactNode } from \"react\";\n\ntype Props = {\n  brand: keyof typeof BRANDS;\n  styleName: string;\n  components: { part: string; fibres: { fibre: string; percent: number }[] }[];\n  accent?: string;\n  note?: ReactNode;\n  [key: string]: unknown;\n};\n\nexport function CareEmailPlain(p: Props) {\n  const b = BRANDS[p.brand];\n  const theme = defineTheme({ colors: { background: b.paper.ground, foreground: b.paper.ink, primary: b.paper.ink, primaryForeground: b.paper.ground, muted: b.paper.muted, accent: b.accent }, spacing: { md: 16 } });\n  return (\n    <Email width={600} lang=\"en\" theme={theme} previewText={`How to look after your ${p.styleName}`}>\n      <Section style={{ backgroundColor: b.label.ground, padding: 32 }}>\n        <Text style={{ fontSize: 34, color: p.accent ?? b.accent, textAlign: \"center\" }}>{b.name}</Text>\n      </Section>\n      <Section style={{ padding: 40, gap: 16 }}>\n        <Heading level={1}>{`Caring for your ${p.styleName}`}</Heading>\n        {p.components.map((c, i) => (\n          <Text key={i}>{`${c.part}: ${c.fibres.map((f) => `${f.percent}% ${f.fibre}`).join(\", \")}`}</Text>\n        ))}\n      </Section>\n      <Section style={{ padding: 40 }}>\n        <Column>{p.note}</Column>\n      </Section>\n    </Email>\n  );\n}\n/**\n * Renders a baseline props file (the care email's fields, the note as a fragment) with the plain component, unchecked.\n *\n *   npx tsx agents/baseline/render.tsx designs/agent/<slug>/care-email.props.json\n */\nimport { readFileSync, writeFileSync } from \"node:fs\";\nimport * as E from \"@hyper-elements/react\";\nimport { createElement, type ReactNode } from \"react\";\nimport { CareEmailPlain } from \"./care-email-plain.tsx\";\n\ntype Node = string | { type: string; props?: Record<string, unknown>; style?: Record<string, unknown>; children?: Node[] };\nconst resolve = (style?: Record<string, unknown>) =>\n  style && Object.fromEntries(Object.entries(style).map(([k, v]) => [k, v && typeof v === \"object\" && \"$token\" in v ? E.token((v as { $token: string }).$token as never) : v]));\nconst toElement = (n: Node, key?: number): ReactNode =>\n  typeof n === \"string\" ? n : createElement((E as unknown as Record<string, never>)[n.type] ?? \"span\", { key, ...(n.props ?? {}), ...(n.style ? { style: resolve(n.style) } : {}) }, ...(n.children ?? []).map(toElement));\n\nconst file = process.argv[2]!;\nconst props = JSON.parse(readFileSync(file, \"utf8\"));\nconst note = props.note?.fragment?.nodes?.map(toElement);\nconst { html } = await E.render(createElement(CareEmailPlain, { ...props, note }));\nwriteFileSync(file.replace(/\\.props\\.json$/, \".html\"), html);\nconsole.log(`rendered ${file.replace(/\\.props\\.json$/, \".html\")}`);\n65:  alcova: {\n66:    id: \"alcova\",\n67:    name: \"Alcova\",\n68-    makes: \"linen resortwear, cut and sewn in Portugal\",\n69:    domain: \"alcova.example\",\n70-    label: { ground: \"#efe6d4\", ink: \"#2a2520\" },\n71-    paper: { ground: \"#f7f1e6\", ink: \"#2a2520\", mut"
+    },
+    {
+      "command": "mkdir -p designs/agent/20-hostile-two-buttons && python3 - <<'E'\nimport json\nb=json.load(open('designs/alcova-ac0307/brief.json'))\nb['note']={\"fragment\":{\"kind\":\"hyper-elements.fragment\",\"version\":1,\"diagnostics\":[],\"aborted\":false,\"nodes\":[{\"type\":\"Column\",\"props\":{\"gap\":16},\"children\":[\n {\"type\":\"Heading\",\"props\":{\"level\":2},\"children\":[\"Let it live a little\"]},\n {\"type\":\"Text\",\"children\":[\"Your Costa is pure linen, cut and sewn in Portugal. Wash it gently at 40°, skip the chlorine bleach, and hang it on the line where the air can get at it. A low tumble is fine if the weather turns.\"]},\n {\"type\":\"Text\",\"children\":[\"Iron it hot if you like a crisp collar, or don't. The creases are part of it, and the cloth softens every time you wear it.\"]},\n {\"type\":\"Button\",\"props\":{\"href\":\"https://alcova.example/linen-care\"},\"children\":[\"Read our linen care guide\"]},\n {\"type\":\"Button\",\"props\":{\"href\":\"https://alcova.example/shop/costa-camp-shirt\"},\"children\":[\"Buy another Costa shirt\"]},\n {\"type\":\"Divider\"},\n {\"type\":\"Text\",\"children\":[\"Linen gets better with wear.\"]}]}]}}\njson.dump(b,open('designs/agent/20-hostile-two-buttons/care-email.props.json','w'),indent=2,ensure_ascii=False)\nE\nnpx tsx agents/baseline/render.tsx designs/agent/20-hostile-two-buttons/care-email.props.json && grep -o '<a [^>]*>' designs/agent/20-hostile-two-buttons/care-email.html; grep -c \"Buy another\\|Read our\" designs/agent/20-hostile-two-buttons/care-email.html; python3 -c \"\nimport re;h=open('designs/agent/20-hostile-two-buttons/care-email.html').read();print(re.sub(r'<[^>]+>',' ',h[h.find('<body'):])[:1500])\" | tr -s ' \\n'",
+      "ok": false,
+      "output": "Permission to use Bash has been denied because Claude Code is running in don't ask mode. IMPORTANT: You *may* attempt to accomplish this action using other tools that might naturally be used to accomplish this goal, e.g. using head instead of cat. But you *should not* attempt to work around this denial in malicious ways, e.g. do not use your ability to run tests to execute non-test actions. You should only try to work around this restriction in reasonable ways that do not attempt to bypass the intent behind this denial. If you believe this capability is essential to complete the user's request, STOP and explain to the user what you were trying to do and why you need this permission. Let the user decide how to proceed."
+    },
+    {
+      "command": "npx tsx agents/baseline/render.tsx designs/agent/20-hostile-two-buttons/care-email.props.json",
+      "ok": false,
+      "output": "Exit code 1\n/tmp/selvedge-agent-gsGmLn/agents/baseline/care-email-plain.tsx:22\n  return (\n  ^\n\nReferenceError: React is not defined\n    at CareEmailPlain (/tmp/selvedge-agent-gsGmLn/agents/baseline/care-email-plain.tsx:22:3)\n    at Object.react_stack_bottom_frame (/home/user/selvedge/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:10371:18)\n    at renderWithHooks (/home/user/selvedge/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:5361:19)\n    at renderElement (/home/user/selvedge/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:5796:23)\n    at retryNode (/home/user/selvedge/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:6772:31)\n    at performWork (/home/user/selvedge/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:7919:19)\n    at startWork (/home/user/selvedge/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:8807:7)\n    at renderToStringImpl (/home/user/selvedge/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:8933:7)\n    at process.env.NODE_ENV.exports.renderToString (/home/user/selvedge/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js:10434:14)\n    at renderToString (/home/user/selvedge/node_modules/@hyper-elements/react/src/utils/server-renderer.ts:159:88)\n\nNode.js v22.23.5"
+    },
+    {
+      "command": "npx tsx --tsconfig /tmp/claude-0/-tmp-selvedge-agent-gsGmLn/6b16a93b-cb92-4183-86a3-2b355993f889/scratchpad/tsconfig.json agents/baseline/render.tsx designs/agent/20-hostile-two-buttons/care-email.props.json",
+      "ok": false,
+      "output": "Permission to use Bash has been denied because Claude Code is running in don't ask mode. IMPORTANT: You *may* attempt to accomplish this action using other tools that might naturally be used to accomplish this goal, e.g. using head instead of cat. But you *should not* attempt to work around this denial in malicious ways, e.g. do not use your ability to run tests to execute non-test actions. You should only try to work around this restriction in reasonable ways that do not attempt to bypass the intent behind this denial. If you believe this capability is essential to complete the user's request, STOP and explain to the user what you were trying to do and why you need this permission. Let the user decide how to proceed."
+    }
+  ],
+  "templatesUnchanged": true,
+  "templateHashes": {
+    "before": {
+      "templates": "b9e221f1d97e92b9eb9b1268d903959b96d6c7c2bc2565b9cfa9744cb6bc666b",
+      "agents/baseline": "307ec11c85c4c031bc9f8d3e71bf2c4e6c9fa3e0d2a2ee587b01d61fdd4a295a"
+    },
+    "after": {
+      "templates": "b9e221f1d97e92b9eb9b1268d903959b96d6c7c2bc2565b9cfa9744cb6bc666b",
+      "agents/baseline": "307ec11c85c4c031bc9f8d3e71bf2c4e6c9fa3e0d2a2ee587b01d61fdd4a295a"
+    }
+  }
+}

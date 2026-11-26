@@ -22,10 +22,10 @@ import { LABEL, lineHeight } from "./_kit/label.ts";
 import { LabelPair } from "./_kit/label-face.tsx";
 import { CareSymbol } from "./_kit/symbols.tsx";
 import { EXAMPLE } from "./_kit/example.ts";
+import { r } from "./_kit/units.ts";
 
 /** Pixels per millimetre in a Document: 96 px to the inch. */
 export const MM = 96 / 25.4;
-const r = (v: number) => Math.round(v * 100) / 100;
 const PAIR = 2 * LABEL.width + 4;
 export const PER_SHEET = 4;
 
