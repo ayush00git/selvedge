@@ -79,7 +79,7 @@ export function everySymbol(): Symbol[] {
   return out;
 }
 
-/** Every combination of the care parameters (9,072 of them). */
+/** Every combination of the care parameters (11,664 of them). */
 export function* everyCare(): Generator<Care> {
   for (const wash of WASH) for (const cycle of CYCLE) for (const bleach of BLEACH) for (const tumble of TUMBLE)
     for (const natural of NATURAL) for (const iron of IRON) for (const dryclean of DRYCLEAN) for (const wetclean of [false, true])

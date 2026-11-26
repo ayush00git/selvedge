@@ -30,5 +30,22 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "satori": "0.33.5"
+  },
+  "description": "Care and content labels for many fashion brands, from one garment record: the sewn label and swing tag, the factory spec, the care email and the care page, built on Hyper Elements template().",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p .",
+    "check": "hyper-elements check templates/ --max-warnings 0 && hyper-elements check designs/ --require-template --max-warnings 0",
+    "render": "hyper-elements render designs/ --out out",
+    "test": "node --import tsx --test --test-concurrency=1 test/*.test.ts test/*.test.tsx",
+    "replay": "node --import tsx --test test/replay.test.ts",
+    "rerecord": "tsx scripts/rerecord.ts && tsx scripts/refused.ts",
+    "symbols": "tsx scripts/symbols.tsx",
+    "gallery": "tsx scripts/gallery.ts && tsx scripts/gallery-check.tsx",
+    "hero": "tsx scripts/hero.tsx",
+    "gif": "tsx scripts/gif.tsx",
+    "shots": "tsx scripts/shots.ts"
   }
 }

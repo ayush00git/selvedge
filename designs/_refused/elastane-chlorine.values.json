@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../templates/label-card.tsx",
+    "id": "selvedge.LabelCard",
+    "version": "1.0.0"
+  },
+  "formats": [
+    "label"
+  ],
+  "values": {
+    "brand": "corrie",
+    "styleName": "Stac shell jacket",
+    "styleNumber": "CR-5520",
+    "season": "AW26",
+    "construction": "plain",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "polyester",
+            "percent": 88
+          },
+          {
+            "fibre": "elastane",
+            "percent": 12
+          }
+        ]
+      },
+      {
+        "part": "lining",
+        "fibres": [
+          {
+            "fibre": "polyester",
+            "percent": 100
+          }
+        ]
+      }
+    ],
+    "care": {
+      "wash": "30",
+      "cycle": "gentle",
+      "bleach": "any",
+      "tumble": "low",
+      "natural": "drip",
+      "iron": "low",
+      "dryclean": "no",
+      "wetclean": false
+    },
+    "origin": "vietnam",
+    "rn": "RN 158822",
+    "ca": "CA 51907",
+    "markets": [
+      "US",
+      "CA",
+      "UK"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ]
+  }
+}

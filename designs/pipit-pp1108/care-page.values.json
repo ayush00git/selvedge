@@ -4,7 +4,7 @@
     "module": "../../templates/care-page.tsx",
     "id": "selvedge.CarePage",
     "version": "1.0.0",
-    "sha256": "377afaa5e0df60d10b9d258ffd67b871c799447718bf371447481c9352fabad6"
+    "sha256": "b8ddd2fbd8c68eb7cbb018f91cac2234af55f0041121ed5512dcfd110c86b90f"
   },
   "values": {
     "brand": "pipit",

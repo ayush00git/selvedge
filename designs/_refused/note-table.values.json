@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../templates/care-email.tsx",
+    "id": "selvedge.CareEmail",
+    "version": "1.0.0"
+  },
+  "values": {
+    "brand": "corrie",
+    "styleName": "Stac shell jacket",
+    "styleNumber": "CR-5520",
+    "season": "AW26",
+    "construction": "plain",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "polyester",
+            "percent": 88
+          },
+          {
+            "fibre": "elastane",
+            "percent": 12
+          }
+        ]
+      },
+      {
+        "part": "lining",
+        "fibres": [
+          {
+            "fibre": "polyester",
+            "percent": 100
+          }
+        ]
+      }
+    ],
+    "care": {
+      "wash": "30",
+      "cycle": "gentle",
+      "bleach": "no",
+      "tumble": "low",
+      "natural": "drip",
+      "iron": "low",
+      "dryclean": "no",
+      "wetclean": false
+    },
+    "origin": "vietnam",
+    "rn": "RN 158822",
+    "ca": "CA 51907",
+    "markets": [
+      "US",
+      "CA",
+      "UK"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "note": {
+      "fragment": {
+        "kind": "hyper-elements.fragment",
+        "version": 1,
+        "nodes": [
+          {
+            "type": "Table",
+            "children": [
+              {
+                "type": "TableRow",
+                "children": [
+                  {
+                    "type": "TableCell",
+                    "children": [
+                      "Reproof every"
+                    ]
+                  },
+                  {
+                    "type": "TableCell",
+                    "children": [
+                      "10 washes"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "diagnostics": [],
+        "aborted": false
+      }
+    }
+  }
+}

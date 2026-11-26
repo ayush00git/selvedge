@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../templates/label-card.tsx",
+    "id": "selvedge.LabelCard",
+    "version": "1.0.0"
+  },
+  "formats": [
+    "label"
+  ],
+  "values": {
+    "brand": "hardpan",
+    "styleName": "Furrow selvedge jean",
+    "styleNumber": "HP-1440",
+    "season": "AW26",
+    "construction": "twill",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "cotton",
+            "percent": 98
+          },
+          {
+            "fibre": "elastane",
+            "percent": 2
+          }
+        ]
+      },
+      {
+        "part": "pocket",
+        "fibres": [
+          {
+            "fibre": "polyester",
+            "percent": 65
+          },
+          {
+            "fibre": "cotton",
+            "percent": 35
+          }
+        ]
+      }
+    ],
+    "care": {
+      "wash": "30",
+      "cycle": "normal",
+      "bleach": "no",
+      "tumble": "no",
+      "natural": "line",
+      "iron": "high",
+      "dryclean": "no",
+      "wetclean": false
+    },
+    "origin": "japan",
+    "rn": "RN 149917",
+    "markets": [
+      "US",
+      "UK",
+      "ES"
+    ],
+    "sizes": [
+      "W28",
+      "W30",
+      "W32",
+      "W34",
+      "W36"
+    ]
+  }
+}

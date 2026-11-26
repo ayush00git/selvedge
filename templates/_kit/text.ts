@@ -34,7 +34,7 @@ export const ordered = (fibres: readonly Fibreshare[]) => {
 
 export function composition(comps: readonly Comp[], names: Names, lang: Lang): string[] {
   return comps.map((c) => {
-    const list = ordered(c.fibres).map((f) => `${f.percent}%\u00a0${name(f, names, lang).replace(/ /g, "\u00a0")}`).join(", ");
+    const list = ordered(c.fibres).map((f) => `${f.percent}%\u00a0${name(f, names, lang)}`).join(", ");
     return comps.length === 1 ? list : `${PARTS[c.part][lang]} ${list}`;
   });
 }

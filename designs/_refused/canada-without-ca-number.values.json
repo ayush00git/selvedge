@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../templates/label-card.tsx",
+    "id": "selvedge.LabelCard",
+    "version": "1.0.0"
+  },
+  "formats": [
+    "label"
+  ],
+  "values": {
+    "brand": "lunaire",
+    "styleName": "Nocturne slip dress",
+    "styleNumber": "LN-0412",
+    "season": "AW26",
+    "construction": "satin",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "silk",
+            "percent": 100
+          }
+        ]
+      }
+    ],
+    "care": {
+      "wash": "hand",
+      "cycle": "very-gentle",
+      "bleach": "no",
+      "tumble": "no",
+      "natural": "drip",
+      "iron": "low",
+      "dryclean": "P",
+      "wetclean": true
+    },
+    "origin": "italy",
+    "rn": "RN 166403",
+    "markets": [
+      "US",
+      "FR",
+      "IT",
+      "CA"
+    ],
+    "sizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ]
+  }
+}

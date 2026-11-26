@@ -4,7 +4,7 @@
     "module": "../../templates/care-email.tsx",
     "id": "selvedge.CareEmail",
     "version": "1.0.0",
-    "sha256": "aa8e94aed74498a9fd5dcb4f23d151b71923bc346d7a517ddc1ddd0cc18ac9fb"
+    "sha256": "ca2ad341397a2f5c3fc37c7616ff82c0e6bf53d8ace4fef31e258e023c2bc25b"
   },
   "values": {
     "brand": "hardpan",
