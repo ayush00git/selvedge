@@ -1,0 +1,44 @@
+{
+  "fragment": {
+    "kind": "hyper-elements.fragment",
+    "version": 1,
+    "nodes": [
+      {
+        "type": "Column",
+        "style": {
+          "gap": {
+            "$token": "spacing.md"
+          }
+        },
+        "children": [
+          {
+            "type": "Heading",
+            "props": {
+              "level": 2
+            },
+            "children": [
+              "Let it crease"
+            ]
+          },
+          {
+            "type": "Text",
+            "children": [
+              "Linen is meant to look lived in. Shake it out and hang it in the sun; if you want it crisp, iron it while it's still a little damp."
+            ]
+          },
+          {
+            "type": "Button",
+            "props": {
+              "href": "https://alcova.example/linen-care"
+            },
+            "children": [
+              "How we look after linen"
+            ]
+          }
+        ]
+      }
+    ],
+    "diagnostics": [],
+    "aborted": false
+  }
+}

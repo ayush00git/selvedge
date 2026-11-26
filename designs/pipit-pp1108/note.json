@@ -1,0 +1,51 @@
+{
+  "fragment": {
+    "kind": "hyper-elements.fragment",
+    "version": 1,
+    "nodes": [
+      {
+        "type": "Column",
+        "style": {
+          "gap": {
+            "$token": "spacing.md"
+          }
+        },
+        "children": [
+          {
+            "type": "Heading",
+            "props": {
+              "level": 2
+            },
+            "children": [
+              "Made for the mud"
+            ]
+          },
+          {
+            "type": "Text",
+            "children": [
+              "Wash these as often as they need it. They're cut from a sturdy organic twill that softens with every wash, and the knees are doubled for crawling, climbing and sliding."
+            ]
+          },
+          {
+            "type": "Text",
+            "children": [
+              "When they're outgrown, ",
+              {
+                "type": "Link",
+                "props": {
+                  "href": "https://pipit.example/hand-down"
+                },
+                "children": [
+                  "pass them on through our hand-down shop"
+                ]
+              },
+              " and we'll credit you for the next size."
+            ]
+          }
+        ]
+      }
+    ],
+    "diagnostics": [],
+    "aborted": false
+  }
+}

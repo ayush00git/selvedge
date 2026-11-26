@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../templates/care-page.tsx",
+    "id": "selvedge.CarePage",
+    "version": "1.0.0",
+    "sha256": "377afaa5e0df60d10b9d258ffd67b871c799447718bf371447481c9352fabad6"
+  },
+  "values": {
+    "brand": "pipit",
+    "styleName": "Wren dungarees",
+    "styleNumber": "PP-1108",
+    "season": "SS27",
+    "construction": "twill",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "cotton",
+            "percent": 98,
+            "organic": true,
+            "fromBamboo": false
+          },
+          {
+            "fibre": "elastane",
+            "percent": 2,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "organicCertificate": {
+      "standard": "GOTS",
+      "licence": "CU-1048213"
+    },
+    "care": {
+      "wash": "40",
+      "cycle": "normal",
+      "bleach": "non-chlorine",
+      "tumble": "low",
+      "natural": "line",
+      "iron": "medium",
+      "dryclean": "no",
+      "wetclean": false
+    },
+    "origin": "portugal",
+    "ca": "CA 40218",
+    "markets": [
+      "UK",
+      "CA",
+      "FR"
+    ],
+    "sizes": [
+      "2Y",
+      "3Y",
+      "4Y",
+      "6Y",
+      "8Y",
+      "10Y"
+    ]
+  }
+}

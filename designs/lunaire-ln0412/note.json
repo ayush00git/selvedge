@@ -1,0 +1,51 @@
+{
+  "fragment": {
+    "kind": "hyper-elements.fragment",
+    "version": 1,
+    "nodes": [
+      {
+        "type": "Column",
+        "style": {
+          "gap": {
+            "$token": "spacing.md"
+          }
+        },
+        "children": [
+          {
+            "type": "Heading",
+            "props": {
+              "level": 2
+            },
+            "children": [
+              "For the evenings to come"
+            ]
+          },
+          {
+            "type": "Text",
+            "children": [
+              "Silk wants cool water, a little silk wash and no wringing: roll it in a towel, then hang it to dry away from the sun."
+            ]
+          },
+          {
+            "type": "Text",
+            "children": [
+              "Steam lifts creases better than an iron. For anything more, ",
+              {
+                "type": "Link",
+                "props": {
+                  "href": "https://lunaire.example/atelier"
+                },
+                "children": [
+                  "our atelier"
+                ]
+              },
+              " cleans and repairs every Lunaire piece."
+            ]
+          }
+        ]
+      }
+    ],
+    "diagnostics": [],
+    "aborted": false
+  }
+}

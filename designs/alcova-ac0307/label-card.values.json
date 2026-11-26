@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../templates/label-card.tsx",
+    "id": "selvedge.LabelCard",
+    "version": "1.0.0",
+    "sha256": "d791be811bb86238c448849c49b7cc744b8a7fbb643e1d073b69bb60d267313c"
+  },
+  "formats": [
+    "label",
+    "swingtag"
+  ],
+  "values": {
+    "brand": "alcova",
+    "styleName": "Costa camp shirt",
+    "styleNumber": "AC-0307",
+    "season": "SS27",
+    "construction": "plain",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "linen",
+            "percent": 100,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "care": {
+      "wash": "40",
+      "cycle": "gentle",
+      "bleach": "non-chlorine",
+      "tumble": "low",
+      "natural": "line",
+      "iron": "high",
+      "dryclean": "P",
+      "wetclean": false
+    },
+    "origin": "portugal",
+    "markets": [
+      "UK",
+      "IT",
+      "ES"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ]
+  }
+}

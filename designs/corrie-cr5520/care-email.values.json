@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../../templates/care-email.tsx",
+    "id": "selvedge.CareEmail",
+    "version": "1.0.0",
+    "sha256": "aa8e94aed74498a9fd5dcb4f23d151b71923bc346d7a517ddc1ddd0cc18ac9fb"
+  },
+  "values": {
+    "brand": "corrie",
+    "styleName": "Stac shell jacket",
+    "styleNumber": "CR-5520",
+    "season": "AW26",
+    "construction": "plain",
+    "components": [
+      {
+        "part": "main",
+        "fibres": [
+          {
+            "fibre": "polyester",
+            "percent": 88,
+            "organic": false,
+            "fromBamboo": false
+          },
+          {
+            "fibre": "elastane",
+            "percent": 12,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      },
+      {
+        "part": "lining",
+        "fibres": [
+          {
+            "fibre": "polyester",
+            "percent": 100,
+            "organic": false,
+            "fromBamboo": false
+          }
+        ]
+      }
+    ],
+    "care": {
+      "wash": "30",
+      "cycle": "gentle",
+      "bleach": "no",
+      "tumble": "low",
+      "natural": "drip",
+      "iron": "low",
+      "dryclean": "no",
+      "wetclean": false
+    },
+    "origin": "vietnam",
+    "rn": "RN 158822",
+    "ca": "CA 51907",
+    "markets": [
+      "US",
+      "CA",
+      "UK"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "note": {
+      "fragment": {
+        "kind": "hyper-elements.fragment",
+        "version": 1,
+        "nodes": [
+          {
+            "type": "Column",
+            "style": {
+              "gap": {
+                "$token": "spacing.md"
+              }
+            },
+            "children": [
+              {
+                "type": "Heading",
+                "props": {
+                  "level": 2
+                },
+                "children": [
+                  "Keep it waterproof"
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Dirt and body oils stop a shell shedding rain. Wash it when it stops beading, close the zips, and give it twenty minutes in a low dryer: the heat brings the water repellency back."
+                ]
+              },
+              {
+                "type": "Text",
+                "children": [
+                  "Torn it on a fence? ",
+                  {
+                    "type": "Link",
+                    "props": {
+                      "href": "https://corrie.example/repairs"
+                    },
+                    "children": [
+                      "Send it to our repair bench"
+                    ]
+                  },
+                  " and we'll tape it properly."
+                ]
+              }
+            ]
+          }
+        ],
+        "diagnostics": [],
+        "aborted": false
+      }
+    }
+  }
+}

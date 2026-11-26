@@ -1,0 +1,51 @@
+{
+  "fragment": {
+    "kind": "hyper-elements.fragment",
+    "version": 1,
+    "nodes": [
+      {
+        "type": "Column",
+        "style": {
+          "gap": {
+            "$token": "spacing.md"
+          }
+        },
+        "children": [
+          {
+            "type": "Heading",
+            "props": {
+              "level": 2
+            },
+            "children": [
+              "Wear it in"
+            ]
+          },
+          {
+            "type": "Text",
+            "children": [
+              "Raw selvedge rewards patience. Wear them hard for six months before the first wash, then wash them cold and inside out, and hang them to dry."
+            ]
+          },
+          {
+            "type": "Text",
+            "children": [
+              "Blown a knee or a crotch seam? ",
+              {
+                "type": "Link",
+                "props": {
+                  "href": "https://hardpan.example/repairs"
+                },
+                "children": [
+                  "Our repair shop"
+                ]
+              },
+              " darns and patches Hardpan jeans for life."
+            ]
+          }
+        ]
+      }
+    ],
+    "diagnostics": [],
+    "aborted": false
+  }
+}

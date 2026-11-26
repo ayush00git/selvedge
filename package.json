@@ -1,0 +1,34 @@
+{
+  "name": "selvedge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "hyperElements": {
+    "templates": [
+      "templates/**"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/pngjs": "6.0.5",
+    "@types/react": "19.3.3",
+    "esbuild": "0.28.2",
+    "jsqr": "1.4.0",
+    "playwright-core": "1.65.1",
+    "pngjs": "7.0.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  },
+  "dependencies": {
+    "@hyper-elements/cli": "0.3.3",
+    "@hyper-elements/email-clients": "0.5.3",
+    "@hyper-elements/lint": "0.1.11",
+    "@hyper-elements/react": "0.5.2",
+    "@react-pdf/renderer": "4.9.2",
+    "@resvg/resvg-js": "2.6.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "satori": "0.33.5"
+  }
+}

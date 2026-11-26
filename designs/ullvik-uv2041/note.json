@@ -1,0 +1,51 @@
+{
+  "fragment": {
+    "kind": "hyper-elements.fragment",
+    "version": 1,
+    "nodes": [
+      {
+        "type": "Column",
+        "style": {
+          "gap": {
+            "$token": "spacing.md"
+          }
+        },
+        "children": [
+          {
+            "type": "Heading",
+            "props": {
+              "level": 2
+            },
+            "children": [
+              "From the knitters"
+            ]
+          },
+          {
+            "type": "Text",
+            "children": [
+              "Merino keeps itself fresh. Air it overnight on a hanger and it'll go weeks between washes; when it does need one, cool water and a towel laid flat are all it asks for."
+            ]
+          },
+          {
+            "type": "Text",
+            "children": [
+              "If a hole appears, ",
+              {
+                "type": "Link",
+                "props": {
+                  "href": "https://ullvik.example/mending"
+                },
+                "children": [
+                  "our mending notes"
+                ]
+              },
+              " show how to darn it, or send it back and we'll do it for you."
+            ]
+          }
+        ]
+      }
+    ],
+    "diagnostics": [],
+    "aborted": false
+  }
+}
